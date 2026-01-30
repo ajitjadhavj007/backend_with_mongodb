@@ -1,0 +1,13 @@
+<html>
+    <head>
+        <title>edit page</title>
+    </head>
+    <body>
+<h3> edit your chat<%=chat._id %></h3>
+<p> this chat was send from <b> <%= chat.from %> </b> to <%= chat.to %></p>
+<form method="POST" action="/chats/<%= chat._id%>?_method=put" >
+    <textarea name="msg" row="5" cols="10"><%= chat.msg %></textarea>
+    <button>Edit</button>
+</form>
+    </body>
+</html>
